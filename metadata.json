@@ -1,0 +1,6 @@
+{
+  "name": "Techfest Cyber Ambassador Portal",
+  "description": "Become the Cyber Ambassador of IIT Bombay Techfest. Lead innovation, build communities, and represent India's largest science and technology festival.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
